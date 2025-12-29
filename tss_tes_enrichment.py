@@ -6,12 +6,12 @@ Expected input:
     --parquet   Annotation file produced by annotate_zdna.py
     --out       Output TSV file
     --wup       Upstream window (default 150)
-    --wdown     Downstream window (default 50)
+    --wdown     Downstream window (default 150)
 
 Output:
     A table with one row per assembly containing:
-        TSS_-150 .. TSS_+50
-        TES_-50  .. TES_+150
+        TSS_-150 .. TSS_+150
+        TES_-150  .. TES_+150
     Where each entry is the fraction of genes with ≥1 Z-DNA overlap
     at that relative position.
 """
