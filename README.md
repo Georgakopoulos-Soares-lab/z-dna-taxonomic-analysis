@@ -4,18 +4,16 @@
   <img src="figure1.png" alt="Study overview (Fig. 1A)" width="800">
 </p>
  
-Code for Megalovasilis et al., **"Characterization of Z-DNA/Z-RNA dynamics across organismal and viral genomes"**, *Genome Research* ([YEAR]; doi: [DOI]).
+
  
-We predicted Z-DNA- and Z-RNA-forming sequences with ZSeeker in 323,959 complete and reference genome assemblies (60,782 species) from Archaea, Bacteria, Eukaryota and Viruses, excluded predicted bases within short tandem repeats (STRs) annotated with PERF, and compared every genome with a dinucleotide-preserving shuffled control. The analyses cover density across the taxonomy, prediction score and length, dinucleotide composition, enrichment over the shuffled genomes, genomic compartments, profiles around transcription start and end sites, CpG islands in eight telomere-to-telomere (T2T) primate genomes, and the presence and depletion of predicted Z-DNA/Z-RNA across viral families.
+We predicted Z-DNA- and Z-RNA-forming sequences with ZSeeker in more than 320,000 complete and reference genome assemblies (> 60,000 species) from Archaea, Bacteria, Eukaryota and Viruses, excluded predicted bases within short tandem repeats (STRs) annotated with PERF, and compared every genome with a dinucleotide-preserving shuffled control. The analyses cover density across the taxonomy, prediction score and length, dinucleotide composition, enrichment over the shuffled genomes, genomic compartments, profiles around transcription start and end sites, CpG islands in eight telomere-to-telomere (T2T) primate genomes, and the presence and depletion of predicted Z-DNA/Z-RNA across viral families.
  
 ## Repository contents
  
 | Path | Description |
 |---|---|
 | `[NOTEBOOK NAME].ipynb` | The complete study in one notebook: part A (data download to every analysis table) and part B (every figure panel and its statistics) |
-| `make_supplemental_tables.py` | Builds Supplementary Tables S1–S3 from the notebook outputs |
-| `environment/` | Conda environments used (`py_env.yml`, `zseeker_env.yml`, `perf_env.yml`) |
-| `docs/workflow.png` | Study overview (Fig. 1A) |
+| `figure1.png` | Study overview (Fig. 1) |
 | `LICENSE` | MIT License |
  
 ## Data
