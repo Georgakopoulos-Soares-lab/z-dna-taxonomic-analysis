@@ -1,7 +1,7 @@
 # Z-DNA/Z-RNA dynamics across organismal and viral genomes
  
 <p align="center">
-  <img src="workflow.png" alt="Study overview (Fig. 1A)" width="800">
+  <img src="figure1.png" alt="Study overview (Fig. 1A)" width="800">
 </p>
  
 Code for Megalovasilis et al., **"Characterization of Z-DNA/Z-RNA dynamics across organismal and viral genomes"**, *Genome Research* ([YEAR]; doi: [DOI]).
