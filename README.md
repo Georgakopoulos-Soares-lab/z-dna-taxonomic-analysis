@@ -48,7 +48,6 @@ One section per figure panel (Figs. 2–6, Supplementary Figs. S1–S2 and Table
 ## Running the notebook
  
 - **Paths.** Each cell defines its paths at the top (`OUT`, `FASTA_DIR`, `CONDA` and the output folders). Point them to your own directories.
-- **Environments.** Create the three conda environments in `environment/` (`conda env create -f environment/py_env.yml`, and the same for the other two). The notebook runs in `py_env`.
 - **Long steps (A3, A11, A12, A14, A15).** These were run on a Slurm cluster. Each is a Python cell followed by a commented Slurm script: save the cell as the `.py` file named in the next cell, save the next cell without the leading `# ` as the `.slurm` file, and submit it with `sbatch`. Finished outputs are skipped, so a resubmitted job resumes where it stopped.
 - **Shuffled genomes.** They are never stored. Each is regenerated in memory from the NCBI genome: sequences are upper-cased (U to T, other symbols to N), the random generator is seeded once per assembly with `cksum(accession) mod 2147483647`, and each sequence is shuffled with uShuffle at k = 2. Step A13 checks that dinucleotide counts are preserved and that the same seed gives the identical genome.
 - **Compiled helpers.** Several cells compile small C++17 libraries with `g++` (zlib needed) the first time they run.
