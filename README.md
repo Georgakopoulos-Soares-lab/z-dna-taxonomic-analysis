@@ -12,7 +12,7 @@ We predicted Z-DNA- and Z-RNA-forming sequences with ZSeeker in more than 320,00
  
 | Path | Description |
 |---|---|
-| `zdna_reproducible_analysis_final_order.ipynb` | The complete study in one notebook: part A (data download to every analysis table) and part B (every figure panel and its statistics) |
+| `zdna_reproducible_analysis_final_order.ipynb` | The complete study in one notebook: part A (data download and all analyses) and part B (every figure panel and its statistics) |
 | `figure1.png` | Study overview (Fig. 1) |
 | `LICENSE` | MIT License |
  
