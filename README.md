@@ -27,20 +27,18 @@ All input data are public; nothing needs to be requested from the authors.
 | Viral metadata | NCBI Virus (6 December 2026) |
 | ZSeeker predictions, observed genomes | [ZSeekerDB](https://zseeker-db.com/) on Zenodo. Entire dataset: CSV [10.5281/zenodo.23677639](https://doi.org/10.5281/zenodo.23677639), [10.5281/zenodo.23678010](https://doi.org/10.5281/zenodo.23678010); JSON [10.5281/zenodo.23677625](https://doi.org/10.5281/zenodo.23677625), [10.5281/zenodo.23677745](https://doi.org/10.5281/zenodo.23677745); Parquet [10.5281/zenodo.23677791](https://doi.org/10.5281/zenodo.23677791), [10.5281/zenodo.23677789](https://doi.org/10.5281/zenodo.23677789); BED [10.5281/zenodo.23677870](https://doi.org/10.5281/zenodo.23677870) |
 | ZSeeker predictions by superkingdom | Archaea, Bacteria and Viruses: CSV [23677150](https://doi.org/10.5281/zenodo.23677150), JSON [23677146](https://doi.org/10.5281/zenodo.23677146), Parquet [23677152](https://doi.org/10.5281/zenodo.23677152). Eukaryota: CSV [23677533](https://doi.org/10.5281/zenodo.23677533), JSON [23677610](https://doi.org/10.5281/zenodo.23677610), Parquet [23677297](https://doi.org/10.5281/zenodo.23677297). All four superkingdoms, BED: [23677154](https://doi.org/10.5281/zenodo.23677154) |
- 
-The ZSeekerDB release covers 324,198 assemblies. Of these, 239 were no longer retrievable from NCBI on 7 December 2026 and are excluded from the study; Supplementary Table S2 lists the assemblies analyzed. STR annotations and shuffled genomes are not deposited: part A regenerates them exactly from the NCBI assemblies.
- 
+  
 ## Analysis overview
  
 **Part A. Data preparation and analyses**
  
-1. **Assemblies (A1–A8).** Download the GenBank and RefSeq assembly summaries; select Complete Genome assemblies and chromosome-level RefSeq reference genomes; download genome FASTA and GFF files; remove genomes larger than 1 GB compressed; build the metadata table; recompute genome size from unambiguous A/C/G/T bases.
-2. **Taxonomy (A9–A10).** Assign NCBI ranked lineages to every assembly.
-3. **Predictions (A11–A15).** ZSeeker v1.8 (default parameters) and PERF v0.4.8 STRs (`-m 1 -M 6 -l 10`, at least three repeat units, merged with bedtools) on the observed genomes. A dinucleotide-preserving shuffle of every genome (uShuffle, k = 2) is checked in A13, then ZSeeker and PERF are run on the shuffled genomes.
-4. **Densities (A16–A19).** Genome-wide raw, STR and non-STR Z-DNA/Z-RNA densities for observed and shuffled genomes, an independent check of these densities (A17), eukaryotic motif-diversity densities, and prediction score and length.
-5. **Composition and enrichment (A20–A22).** Dinucleotide frequencies, 10- and 6-class dinucleotide enrichment, and enrichment over the shuffled genomes.
-6. **Genomic context (A23–A27).** Enrichment in genomic compartments from the GFF annotations; profiles around TSSs and TESs; CpG islands (UCSC `cpgIslandExt`) and CpG-masked profiles in the eight T2T primates.
-7. **Viruses (A28–A29).** NCBI Virus metadata, density by viral group, the matched comparison, the leave-one-family-out presence model and the ridge density model.
+1. **Assemblies (A1–A8).** Genome selection, download, filtering, and metadata preparation.
+2. **Taxonomy (A9–A10).** NCBI taxonomic assignment.
+3. **Predictions (A11–A15).** ZSeeker and PERF predictions in observed and dinucleotide-shuffled genomes.
+4. **Densities (A16–A19).** Density calculations, validation, and motif characterization.
+5. **Composition and enrichment (A20–A22).** Dinucleotide composition and enrichment analyses.
+6. **Genomic context (A23–A27).** Genomic compartments, transcriptional boundaries, and CpG island analyses.
+7. **Viruses (A28–A29).** Viral metadata, comparative analyses, and statistical modeling.
  
 **Part B. Figures and statistics**
  
