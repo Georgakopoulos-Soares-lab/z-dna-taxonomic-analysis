@@ -68,8 +68,8 @@ One section per figure panel (Figs. 2–6, Supplementary Figs. S1–S2 and Table
 | g++ with zlib | C++17 | Accelerated counting steps |
  
 ## Citation
- 
-Megalovasilis G, Bochalis E, Chantzi N, Patsakis M, Chartoumpekis DV, Wang G, Vasquez KM, Georgakopoulos-Soares I. Characterization of Z-DNA/Z-RNA dynamics across organismal and viral genomes. *Genome Research* 2026; doi: 10.1101/gr.281768.125.
+
+Megalovasilis G, Bochalis E, Chantzi N, Patsakis M, Chartoumpekis DV, Wang G, Vasquez KM, Georgakopoulos-Soares I. Characterization of Z-DNA/Z-RNA dynamics across organismal and viral genomes. *Genome Research* (in press). doi: [10.1101/gr.281768.125](https://doi.org/10.1101/gr.281768.125)
  
 The ZSeeker predictions can also be browsed in ZSeekerDB: https://zseeker-db.com/
  
